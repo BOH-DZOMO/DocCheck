@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+/* (Optional) Tell Tailwind explicitly where your Django templates live */
+/* This ensures rapid rebuilds if automatic folder discovery lags */
+@source "../../templates/**/*.html";

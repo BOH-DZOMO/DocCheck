@@ -1,0 +1,7 @@
+# PostgreSQL
+# ------------------------------------------------------------------------------
+POSTGRES_HOST=postgres
+POSTGRES_PORT=5432
+POSTGRES_DB=doccheck
+POSTGRES_USER=JlgtRNvZDmjadTXmiinLQQjZpMeYCkqx
+POSTGRES_PASSWORD=8DE1PC8sUsFLqi6V3JlvWeNoHRW6vRsnk5leKZ1dg9sQReWckPUc1LWWL0BIe60N
